@@ -1,0 +1,13 @@
+version: '3'
+services:
+  node1:
+    build: ..
+    ports:
+      - "50051:50051"
+
+  node2:
+    build: ..
+
+  node3:
+    build: ..
+
